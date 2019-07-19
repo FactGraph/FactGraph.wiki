@@ -5,4 +5,4 @@ Welcome to the FactGraph wiki!
 
 ### Elevator Pitch
 
-A graph database for facts and evidence. Answers for humanity's biggest questions.
+A public graph database of facts and evidence. Answers for humanity's biggest questions.
