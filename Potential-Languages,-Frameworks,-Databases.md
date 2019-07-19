@@ -15,9 +15,10 @@
 
 --------------------
 
-## Backend Web Server (maybe just API endpoints)
+## Backend (maybe just an API)
 
-* **[Swagger](https://swagger.io/) / [OpenAPI](https://swagger.io/docs/specification/about/)**
+* **[GraphQL](https://graphql.org/)**
+* [Swagger](https://swagger.io/) / [OpenAPI](https://swagger.io/docs/specification/about/)
 * **[Elixir](http://elixir-lang.org)**, [Phoenix](https://phoenixframework.org/)
   * **[Elchemy](https://github.com/wende/elchemy)**: "Write Elixir code using statically-typed Elm-like syntax."
 * [Go](https://golang.org/), [Revel](https://revel.github.io/)
