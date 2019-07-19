@@ -10,11 +10,9 @@ These are some example questions that may be answered by system (or at least, we
 * Can we trust carbon dating?
 * Is evolution real?
 * Did all life evolve from a single-celled organism?
-* Is climate change real?
-    * Is climate change caused by humans?
-    * Is climate change a problem?
-    * Can humans do something to stop climate change?
 * Is the earth flat?
+* Is climate change really happening?
+* Is climate change caused by humans?
 * Are chemtrails real?
 * Are GMOs safe to eat?
 * Are GMOs bad for the environment?
