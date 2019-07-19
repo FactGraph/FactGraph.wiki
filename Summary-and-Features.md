@@ -2,14 +2,6 @@
 
 FactGraph will be a public graph database of facts (nodes), and the relationships between these facts (edges). The nodes and edges in the graph will have various weights, and these weights should propagate through the graph in order to calculate the probabilities for various answers to questions. The software should detect and report cycles and conflicts in the graph.
 
-* Q: Is the earth 4.543 billion years old?
-* Include all evidence from the following pages:
-  * https://en.wikipedia.org/wiki/Age_of_the_Earth
-  * https://rationalwiki.org/wiki/Age_of_the_Earth
-  * https://rationalwiki.org/wiki/Evidence_against_a_recent_creation 
-
-> (I don't really know what this will look like yet.)
-
 Core graph contributions should generally come from qualified and verified experts (with a Masters or PhD.) 
 
 There should be a secondary "social" layer on top of the core graph. This will be very similar to [Kialo](https://www.kialo.com/)), and will encourage debate and conversation.
@@ -21,3 +13,14 @@ The software could show statistics across different regions, etc. People from di
 It's important that we don't alienate people with different beliefs, and we don't try to impose our own worldview on others. The truth should arise naturally, and it should not be forced. The software must allow for some level of conflict and cognitive dissonance.
 
 This means that we should allow Scientologists to enumerate their core beliefs and contribute to the graph.
+
+### Examples
+
+
+* Q: Is the earth 4.543 billion years old?
+* Include all evidence from the following pages:
+  * https://en.wikipedia.org/wiki/Age_of_the_Earth
+  * https://rationalwiki.org/wiki/Age_of_the_Earth
+  * https://rationalwiki.org/wiki/Evidence_against_a_recent_creation 
+
+> (I don't really know what this will look like yet.)
