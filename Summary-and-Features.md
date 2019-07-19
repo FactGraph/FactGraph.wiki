@@ -18,9 +18,16 @@ This means that we should allow Scientologists to enumerate their core beliefs a
 
 
 * Q: Is the earth 4.543 billion years old?
-* Include all evidence from the following pages:
-  * https://en.wikipedia.org/wiki/Age_of_the_Earth
-  * https://rationalwiki.org/wiki/Age_of_the_Earth
-  * https://rationalwiki.org/wiki/Evidence_against_a_recent_creation 
-
-> (I don't really know what this will look like yet.)
+  * Include all evidence from the following pages:
+    * https://en.wikipedia.org/wiki/Age_of_the_Earth
+    * https://rationalwiki.org/wiki/Age_of_the_Earth
+    * https://rationalwiki.org/wiki/Evidence_against_a_recent_creation 
+    * > (Although I don't really know what this will look like yet.)
+  * ====> Is the earth less than 10,000 years old?
+    * Probability: (10^-100)%
+    * ====> Can the book of Genesis in the Old Testament of the Bible be taken literally?
+      * Probability: (10^-100)%
+  * ====> Did humans evolve from single celled organisms?
+    * Probability: (10^-100)%
+    * ====> Did God create humans?
+      * Probability: (10^-100)%
