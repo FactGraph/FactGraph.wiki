@@ -1,4 +1,4 @@
-"FactGraph" is a placeholder for now. I've also registered the [factgraph.org](factgraph.org) domain. 
+"FactGraph" is a working title for now. I've registered the [factgraph.org](factgraph.org) domain in case we stick to it, but no problem if not.
 
 # Name
 
@@ -20,10 +20,8 @@
 * Tree
 
 
-## Names
+## Name Ideas
 
-
-Names:
 * FactGraph
     * FactGraph.com is already a WP blog - https://blog.factgraph.com
     * I've registered FactGraph.org.
