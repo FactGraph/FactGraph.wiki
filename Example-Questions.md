@@ -1,4 +1,4 @@
-These are some example questions that may be answered by system (or at least, we may be able to calculate a probability for various options.) They may need to be worded differently.
+These are some example questions that might be answered by the database (or we may be able to calculate some probabilities.) *These questions may need to be worded differently.*
 
 * Does God exist?
 * Was Jesus Christ a real person?
