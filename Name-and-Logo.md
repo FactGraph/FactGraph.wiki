@@ -52,3 +52,8 @@
     * Maybe it could be a metaphor - We provide the data and computations, but you still need to do your own thinking.
     * Seems like mentat.com is unused.
 
+# Logo
+
+![An idea for a FactGraph logo](https://github.com/FactGraph/FactGraph-Assets/raw/master/Logo/factgraph-logo.png)
+
+[Sketch file](https://github.com/FactGraph/FactGraph-Assets/blob/master/Logo/factgraph-logo.sketch)
