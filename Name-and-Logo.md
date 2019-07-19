@@ -27,8 +27,8 @@
     * I've registered FactGraph.org.
 * EvidenceGraph
     * evidencegraph.com
-* Evigraph
-    * Kind of looks like “viagra” in the middle
+* EviGraph
+    * It sounds good, but "e**vigra**ph" kind of looks like “viagra” in the middle.
 * Evinode
     * evinode.com - available
     * evinode.org - available
