@@ -46,9 +46,16 @@
 
 ## Infrastructure
 
-* [AWS](https://aws.amazon.com/)
-* [Convox](https://convox.com/)
-* [Kubernetes](https://kubernetes.io/)
+* Cloud Provider
+  * **AWS**
+  * Azure 
+  * Google Cloud
+  * Digital Ocean
+* **CloudFlare**
+* **Netlify**
+* GitHub Pages
+* **[Convox](https://convox.com/)**
+* **[Kubernetes](https://kubernetes.io/)** (via EKS)
 
 ## Frontend
 
