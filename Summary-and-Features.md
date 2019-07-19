@@ -1,4 +1,6 @@
-FactGraph will be a public graph database of facts (nodes), and the relationships between these facts (edges). The nodes and edges in the graph will have various weights, and these weights will propagate through the graph in order to produce a probability for various answers to questions. The software will detect cycles and conflicts in the graph.
+> This is a "stream-of-consciousness" outline that probably doesn't make much sense right now.
+
+FactGraph will be a public graph database of facts (nodes), and the relationships between these facts (edges). The nodes and edges in the graph will have various weights, and these weights should propagate through the graph in order to calculate the probabilities for various answers to questions. The software should detect and report cycles and conflicts in the graph.
 
 Core graph contributions should generally come from qualified and verified experts (with a Masters or PhD.) 
 
