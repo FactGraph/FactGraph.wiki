@@ -15,10 +15,13 @@
 
 --------------------
 
-## Backend (maybe just an API)
+## API
 
 * **[GraphQL](https://graphql.org/)**
 * [Swagger](https://swagger.io/) / [OpenAPI](https://swagger.io/docs/specification/about/)
+
+## Backend (maybe just an API)
+
 * **[Elixir](http://elixir-lang.org)**, [Phoenix](https://phoenixframework.org/)
   * **[Elchemy](https://github.com/wende/elchemy)**: "Write Elixir code using statically-typed Elm-like syntax."
 * [Go](https://golang.org/), [Revel](https://revel.github.io/)
@@ -41,10 +44,10 @@
 
 > We will need to run a lot of computations to propagate weights throughout the graph and calculate final probabilities and outcomes.
 
-* [Rust](https://www.rust-lang.org/)
-* [Go](https://golang.org/), [Revel](https://revel.github.io/)
-* [Elixir](http://elixir-lang.org), [Phoenix](https://phoenixframework.org/)
-* [Clojure](https://clojure.org/), [Luminus](http://www.luminusweb.net/)
+* **[Rust](https://www.rust-lang.org/)**
+* **[Elixir](http://elixir-lang.org) / [Elchemy](https://github.com/wende/elchemy)**
+* [Go](https://golang.org/)
+* [Clojure](https://clojure.org/)
 * [OCaml](https://ocaml.org/)
 
 ## Frontend
