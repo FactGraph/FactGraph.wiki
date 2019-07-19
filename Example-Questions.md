@@ -25,4 +25,4 @@ These are some example questions that might be answered by the database (or we m
 * Is the placebo effect real?
 * Does water have a “memory"?
 
-> Visit [/r/insanepeoplefacebook](https://www.reddit.com/r/insanepeoplefacebook) for inspiration.
+> (Visit [/r/insanepeoplefacebook](https://www.reddit.com/r/insanepeoplefacebook) for inspiration.)
