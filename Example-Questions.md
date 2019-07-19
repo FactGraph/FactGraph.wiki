@@ -10,6 +10,9 @@ These are some example questions that might be answered by the database (or we m
 * Can we trust carbon dating?
 * Is evolution real?
 * Did all life evolve from a single-celled organism?
+* Do alien lifeforms exist?
+* Have aliens ever visited Earth?
+* Is it possible for aliens to visit Earth in the next 50 years?
 * Is the earth flat?
 * Is climate change really happening?
 * Is climate change caused by humans?
