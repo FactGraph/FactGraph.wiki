@@ -1,4 +1,4 @@
-> This is a "stream-of-consciousness" outline that probably doesn't make much sense right now.
+> Note: This is a "stream-of-consciousness" outline that probably doesn't make a lot of sense right now.
 
 FactGraph will be a public graph database of facts (nodes), and the relationships between these facts (edges). The nodes and edges in the graph will have various weights, and these weights should propagate through the graph in order to calculate the probabilities for various answers to questions. The software should detect and report cycles and conflicts in the graph.
 
