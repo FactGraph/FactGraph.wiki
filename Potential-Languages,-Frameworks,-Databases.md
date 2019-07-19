@@ -31,7 +31,7 @@
   * [Companies using Clojure](https://leonid.shevtsov.me/post/companies-that-are-using-clojure/)
 * [Haskell](https://www.haskell.org/), [Yesod/Persistent](https://www.yesodweb.com/book/persistent)
   * [Mercury.co](https://mercury.co) is modern banking software [written in Haskell](https://www.reddit.com/r/haskell/comments/8g9jj8/mercury_is_hiring_an_engineer/).
-* [Reason](https://reasonml.github.io/), Node.js
+* [Reason](https://reasonml.github.io/), [Opium](https://github.com/rgrinberg/opium) (or Node.js)
   * [Reddit: Reason web servers/framework and ORM suggestions?](https://www.reddit.com/r/reasonml/comments/7t6j6p/reason_web_serversframework_and_orm_suggestions/)
 
 ## Backend Computations / Background Jobs
