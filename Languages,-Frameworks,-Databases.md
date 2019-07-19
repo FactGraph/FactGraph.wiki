@@ -25,8 +25,13 @@
 
 * [Reason](https://reasonml.github.io/)
 * [ClojureScript](https://clojurescript.org/)
+* [Elm](https://elm-lang.org/)
+* [Cycle.js](https://cycle.js.org/)
+* [Svelte](https://svelte.technology/)
+  * [No TypeScript yet](https://github.com/sveltejs/svelte/issues/1639)
 * [TypeScript](https://www.typescriptlang.org/), ES6
 * [React](https://reactjs.org/), [Redux](https://redux.js.org/)
+* [Vue](https://vuejs.org/), [Vuex](https://vuex.vuejs.org/)
 
 ## Databases
 
