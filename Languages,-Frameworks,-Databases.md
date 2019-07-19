@@ -10,9 +10,10 @@
 
 # Options
 
---------------------
-
 > Likely choices are in **bold**.
+
+
+--------------------
 
 ## Backend Web Server (maybe just API endpoints)
 
