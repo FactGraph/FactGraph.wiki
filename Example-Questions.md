@@ -14,6 +14,7 @@ These are some example questions that might be answered by the database (or we m
 * Is climate change really happening?
 * Is climate change caused by humans?
 * Are chemtrails real?
+* It is dangerous to drink water with fluoride?
 * Are GMOs safe to eat?
 * Are GMOs bad for the environment?
 * Do vaccines cause autism?
@@ -23,3 +24,5 @@ These are some example questions that might be answered by the database (or we m
   * Does bear bile break down gallstones?
 * Is the placebo effect real?
 * Does water have a “memory"?
+
+> Visit [/r/insanepeoplefacebook](https://www.reddit.com/r/insanepeoplefacebook) for inspiration.
