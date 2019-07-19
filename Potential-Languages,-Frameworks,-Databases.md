@@ -33,6 +33,8 @@
   * [Mercury.co](https://mercury.co) is modern banking software [written in Haskell](https://www.reddit.com/r/haskell/comments/8g9jj8/mercury_is_hiring_an_engineer/).
 * [Reason](https://reasonml.github.io/), [Opium](https://github.com/rgrinberg/opium) (or Node.js)
   * [Reddit: Reason web servers/framework and ORM suggestions?](https://www.reddit.com/r/reasonml/comments/7t6j6p/reason_web_serversframework_and_orm_suggestions/)
+  * [ReasonML Forums: What’s your actual backend language and why?)[https://reasonml.chat/t/whats-your-actual-backend-language-and-why/292/6]
+    * => Mostly JS / Node.js
 
 ## Backend Computations / Background Jobs
 
@@ -43,6 +45,26 @@
 * [Elixir](http://elixir-lang.org), [Phoenix](https://phoenixframework.org/)
 * [Clojure](https://clojure.org/), [Luminus](http://www.luminusweb.net/)
 * [OCaml](https://ocaml.org/)
+
+## Frontend
+
+* **[ReasonML](https://reasonml.github.io/)**
+* [Elm](https://elm-lang.org/)
+  * [YouTube: "Make the Back-End Team Jealous: Elm in Production" by Richard Feldman](https://www.youtube.com/watch?v=FV0DXNB94NE&feature=youtu.be)
+* [ClojureScript](https://clojurescript.org/)
+* [Cycle.js](https://cycle.js.org/)
+* [Svelte](https://svelte.technology/)
+  * [No TypeScript yet](https://github.com/sveltejs/svelte/issues/1639)
+* [TypeScript](https://www.typescriptlang.org/), ES6
+* [React](https://reactjs.org/), [Redux](https://redux.js.org/)
+* [Vue](https://vuejs.org/), [Vuex](https://vuex.vuejs.org/)
+
+## Databases
+
+* **[Neo4J](https://neo4j.com/)**
+* **[Postgres](https://www.postgresql.org/)**
+* **[Redis](https://redis.io/)**
+
 
 ## Infrastructure
 
@@ -56,22 +78,3 @@
 * GitHub Pages
 * **[Convox](https://convox.com/)**
 * **[Kubernetes](https://kubernetes.io/)** (EKS)
-
-## Frontend
-
-* **[Elm](https://elm-lang.org/)**
-  * [YouTube: "Make the Back-End Team Jealous: Elm in Production" by Richard Feldman](https://www.youtube.com/watch?v=FV0DXNB94NE&feature=youtu.be)
-* [Reason](https://reasonml.github.io/)
-* [ClojureScript](https://clojurescript.org/)
-* [Cycle.js](https://cycle.js.org/)
-* [Svelte](https://svelte.technology/)
-  * [No TypeScript yet](https://github.com/sveltejs/svelte/issues/1639)
-* [TypeScript](https://www.typescriptlang.org/), ES6
-* [React](https://reactjs.org/), [Redux](https://redux.js.org/)
-* [Vue](https://vuejs.org/), [Vuex](https://vuex.vuejs.org/)
-
-## Databases
-
-* [Neo4J](https://neo4j.com/)
-* [Postgres](https://www.postgresql.org/)
-* [Redis](https://redis.io/)
