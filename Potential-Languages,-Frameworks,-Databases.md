@@ -69,13 +69,6 @@
 * **[Postgres](https://www.postgresql.org/)**
 * **[Redis](https://redis.io/)**
 
-
-## Blog
-
-* **[Ghost](https://ghost.org/)**
-* [WordPress](https://wordpress.com/)
-* [Hugo](https://gohugo.io/)
-
 ## Infrastructure
 
 * Cloud Provider
@@ -88,3 +81,9 @@
 * GitHub Pages
 * **[Convox](https://convox.com/)**
 * **[Kubernetes](https://kubernetes.io/)** (EKS)
+
+## Blog
+
+* **[Ghost](https://ghost.org/)**
+* [WordPress](https://wordpress.com/)
+* [Hugo](https://gohugo.io/)
