@@ -36,10 +36,13 @@
 
 ## Backend Computations / Background Jobs
 
+> We will need to run a lot of computations to propagate weights throughout the graph and calculate final probabilities and outcomes.
+
 * [Rust](https://www.rust-lang.org/)
 * [Go](https://golang.org/), [Revel](https://revel.github.io/)
 * [Elixir](http://elixir-lang.org), [Phoenix](https://phoenixframework.org/)
 * [Clojure](https://clojure.org/), [Luminus](http://www.luminusweb.net/)
+* [OCaml](https://ocaml.org/)
 
 ## Infrastructure
 
