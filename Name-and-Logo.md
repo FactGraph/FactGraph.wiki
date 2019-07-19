@@ -1,0 +1,56 @@
+"FactGraph" is a placeholder for now. I've also registered the [factgraph.org](factgraph.org) domain. 
+
+# Name
+
+### Prefixes
+
+* Fact
+* Evidence
+* Evi
+* Open
+* Logic
+* Axiom
+* Axio
+
+### Suffixes:
+
+* Graph
+* Node
+* Map
+* Tree
+
+
+## Names
+
+
+Names:
+* FactGraph
+    * FactGraph.com is already a WP blog - https://blog.factgraph.com
+    * I've registered FactGraph.org.
+* EvidenceGraph
+    * evidencegraph.com
+* Evigraph
+    * Kind of looks like “viagra” in the middle
+* Evinode
+    * evinode.com - available
+    * evinode.org - available
+* OpenGraph
+    * Already taken by Facebook
+    * Taken (opengraph.com)
+* LogicGraph
+    * logicgraph.com - $2,195
+    * logicgraph.org is available.
+* LogicNode
+    * logicnode.com - $2,149
+    * logicnode.org
+* LogicMap
+* AxiomGraph
+* AxioGraph
+* OpenAxiom
+* Mentat
+    * [Dune reference](https://dune.fandom.com/wiki/Mentat).
+      > A Mentat was a profession or discipline that was developed as a replacement to the computers and thinking machines following the Butlerian Jihad that banned the creation of machines in the human mind's image, just as the Spacing Guild and the Bene Gesserit took up similar functions.
+    * Doesn’t really make sense though, because the whole point is that "thinking computers" were banned, and this software will be running on a computer.
+    * Maybe it could be a metaphor - We provide the data and computations, but you still need to do your own thinking.
+    * Seems like mentat.com is unused.
+
