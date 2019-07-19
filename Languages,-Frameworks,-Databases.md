@@ -30,6 +30,7 @@
 * [Reason](https://reasonml.github.io/)
 * [ClojureScript](https://clojurescript.org/)
 * [Elm](https://elm-lang.org/)
+  * [YouTube: "Make the Back-End Team Jealous: Elm in Production" by Richard Feldman](https://www.youtube.com/watch?v=FV0DXNB94NE&feature=youtu.be)
 * [Cycle.js](https://cycle.js.org/)
 * [Svelte](https://svelte.technology/)
   * [No TypeScript yet](https://github.com/sveltejs/svelte/issues/1639)
