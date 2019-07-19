@@ -6,6 +6,7 @@
 * The workload will be very read-heavy, so caching with Memcached/Redis/CDN is a top priority.
 * This project will probably be staffed by volunteers (at least at the beginning), and we won't have much funding. We might be able to attract developers if we choose some interesting and modern languages/frameworks. (I would also like to have some fun and learn some new technologies.)
   * On the other hand, more people would be able to contribute if we chose more languages like JavaScript, PHP, or Python.
+* Bugs in the data processing logic could be catastrophic, and completely change the outcomes. Type safety and test coverage is very important.
 
 ## Backend Web Server
 
