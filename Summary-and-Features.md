@@ -14,8 +14,8 @@ It's important that we don't alienate people with different beliefs, and we don'
 
 ### Examples
 
-* Q: Is the earth 4.543 billion years old?
-  * Probability: ~99.999999999999999999999...999%
+* Q: Is the earth ~4.543 billion years old?
+  * Probability: 99.999999999999999999999...999%
   * Reference all evidence from the following pages:
     * https://en.wikipedia.org/wiki/Age_of_the_Earth
     * https://rationalwiki.org/wiki/Age_of_the_Earth
