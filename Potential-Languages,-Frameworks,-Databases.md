@@ -55,14 +55,14 @@
 * **Netlify**
 * GitHub Pages
 * **[Convox](https://convox.com/)**
-* **[Kubernetes](https://kubernetes.io/)** (via EKS)
+* **[Kubernetes](https://kubernetes.io/)** (EKS)
 
 ## Frontend
 
+* **[Elm](https://elm-lang.org/)**
+  * [YouTube: "Make the Back-End Team Jealous: Elm in Production" by Richard Feldman](https://www.youtube.com/watch?v=FV0DXNB94NE&feature=youtu.be)
 * [Reason](https://reasonml.github.io/)
 * [ClojureScript](https://clojurescript.org/)
-* [Elm](https://elm-lang.org/)
-  * [YouTube: "Make the Back-End Team Jealous: Elm in Production" by Richard Feldman](https://www.youtube.com/watch?v=FV0DXNB94NE&feature=youtu.be)
 * [Cycle.js](https://cycle.js.org/)
 * [Svelte](https://svelte.technology/)
   * [No TypeScript yet](https://github.com/sveltejs/svelte/issues/1639)
