@@ -8,15 +8,30 @@
   * On the other hand, more people would be able to contribute if we chose more languages like JavaScript, PHP, or Python.
 * Bugs in any data processing logic could be catastrophic, and completely change the outcomes. Type safety and test coverage is very important.
 
-## Backend Web Server
+# Options
 
-* [Elixir](http://elixir-lang.org), [Phoenix](https://phoenixframework.org/)
+--------------------
+
+> Likely choices are in **bold**.
+
+## Backend Web Server (maybe just API endpoints)
+
+* **[Swagger](https://swagger.io/) / [OpenAPI](https://swagger.io/docs/specification/about/)**
+* **[Elixir](http://elixir-lang.org)**, [Phoenix](https://phoenixframework.org/)
+  * **[Elchemy](https://github.com/wende/elchemy)**: "Write Elixir code using statically-typed Elm-like syntax."
 * [Go](https://golang.org/), [Revel](https://revel.github.io/)
 * [Ruby](https://www.ruby-lang.org/en/), [Rails](https://rubyonrails.org/)
+* [TypeScript](https://www.typescriptlang.org/), [Node.js](https://nodejs.org/en/)
+  * [TypeScript Node Starter on GitHub](https://github.com/microsoft/TypeScript-Node-Starter)
+* [OCaml](https://ocaml.org/), [Eliom](http://ocsigen.org/eliom/6.6/manual/intro)
+  * [OCaml Forums - About Web Development](https://discuss.ocaml.org/t/about-web-development/154) 
+  * [ocaml-community/awesome-ocaml](https://github.com/ocaml-community/awesome-ocaml)
 * [Clojure](https://clojure.org/), [Luminus](http://www.luminusweb.net/)
   * [Companies using Clojure](https://leonid.shevtsov.me/post/companies-that-are-using-clojure/)
 * [Haskell](https://www.haskell.org/), [Yesod/Persistent](https://www.yesodweb.com/book/persistent)
   * [Mercury.co](https://mercury.co) is modern banking software [written in Haskell](https://www.reddit.com/r/haskell/comments/8g9jj8/mercury_is_hiring_an_engineer/).
+* [Reason](https://reasonml.github.io/), Node.js
+  * [Reddit: Reason web servers/framework and ORM suggestions?](https://www.reddit.com/r/reasonml/comments/7t6j6p/reason_web_serversframework_and_orm_suggestions/)
 
 ## Backend Computations / Background Jobs
 
@@ -24,6 +39,12 @@
 * [Go](https://golang.org/), [Revel](https://revel.github.io/)
 * [Elixir](http://elixir-lang.org), [Phoenix](https://phoenixframework.org/)
 * [Clojure](https://clojure.org/), [Luminus](http://www.luminusweb.net/)
+
+## Infrastructure
+
+* [AWS](https://aws.amazon.com/)
+* [Convox](https://convox.com/)
+* [Kubernetes](https://kubernetes.io/)
 
 ## Frontend
 
