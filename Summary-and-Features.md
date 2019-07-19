@@ -10,6 +10,8 @@ People should be able to sign up for a personal account, and keep track of their
 
 The software could show statistics across different regions, etc. People from different religious groups could maintain their own subset of the graph, or a separate graph that has some links to the core graph. E.g. A graph that demonstrates a Christian worldview, and includes all the teachings from the Bible. (Perhaps the software could eventually calculate a list of inconsistencies in religious texts. In the meantime, I'm sure people would like to add these manually.)
 
+The software might also be useful for businesses who want to make better decisions (or stock traders, etc.)
+
 It's important that we don't alienate people with different beliefs, and we don't try to impose our own worldview on others. The truth should arise naturally, and it should not be forced. The software must allow for some level of conflict and cognitive dissonance. (This means that we should even allow Scientologists to enumerate their beliefs and somehow contribute to the graph.)
 
 ### Examples
