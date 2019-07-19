@@ -1,10 +1,4 @@
-## Possible Funding Sources
-
 * Donations
-  * Patreon
-  * Kofi
-  * Tidelift
-  * etc.
 * Commercial or Enterprise licenses for businesses
   * *See also: [Why use the AGPL license?](Why-use-the-AGPL-license)*
 * [YC's Non-profit Program](https://www.ycombinator.com/nonprofits/)
