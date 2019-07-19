@@ -1,7 +1,7 @@
 ## Hacker News
 
 * [Argdown discussion on Hacker News](https://news.ycombinator.com/item?id=20475865)
-  * *(This is what finally motivated me to start working on this project!)*
+  * *(This is what motivated me to start working on the project!)*
   * https://news.ycombinator.com/item?id=20476888
     > I abandoned Kialo with a conclusion that pro/con trees don't map well to reality; we need graphs of facts and their relationships. (Also, my gut feeling is that when you're talking about "arguments" instead of "facts", "evidence" and probabilities, you're in business of convincing, not truth seeking).
   * https://news.ycombinator.com/item?id=20478870
