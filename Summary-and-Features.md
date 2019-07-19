@@ -25,6 +25,6 @@ It's important that we don't alienate people with different beliefs, and we don'
     * ====> Can the book of Genesis in the Old Testament of the Bible be taken literally?
       * Probability: (10^-100)%
   * ====> Did humans evolve from single celled organisms?
-    * Probability: (10^-100)%
+    * Probability: 99.999999999999999999999...%
     * ====> Did God create humans?
       * Probability: (10^-100)%
