@@ -10,9 +10,12 @@
 ## Backend Web Server
 
 * [Elixir](http://elixir-lang.org), [Phoenix](https://phoenixframework.org/)
-* [Clojure](https://clojure.org/), [Luminus](http://www.luminusweb.net/)
 * [Go](https://golang.org/), [Revel](https://revel.github.io/)
 * [Ruby](https://www.ruby-lang.org/en/), [Rails](https://rubyonrails.org/)
+* [Clojure](https://clojure.org/), [Luminus](http://www.luminusweb.net/)
+  * [Companies using Clojure](https://leonid.shevtsov.me/post/companies-that-are-using-clojure/)
+* [Haskell](https://www.haskell.org/), [Yesod/Persistent](https://www.yesodweb.com/book/persistent)
+  * [Mercury.co](https://mercury.co) is modern banking software [written in Haskell](https://www.reddit.com/r/haskell/comments/8g9jj8/mercury_is_hiring_an_engineer/).
 
 ## Backend Computations / Background Jobs
 
