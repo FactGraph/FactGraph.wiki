@@ -1,6 +1,6 @@
 > This is a list of possible languages and frameworks for the backend and frontend.
 
-# Things to Consider
+## Things to Consider
 
 * If this project succeeds, performance will be extremely important. 
 * The workload will be very read-heavy, so caching with Memcached/Redis/CDN is a top priority.
