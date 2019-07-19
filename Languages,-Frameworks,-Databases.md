@@ -1,18 +1,32 @@
 > This is a list of possible languages and frameworks for the backend and frontend.
 
-## Backend
+# Things to Consider
+
+* If this project succeeds, performance will be extremely important. 
+* The workload will be very read-heavy, so caching with Memcached/Redis/CDN is a top priority.
+* This project will probably be staffed by volunteers (at least at the beginning), and we won't have much funding. We might be able to attract developers if we choose some interesting and modern languages/frameworks.
+  * On the other hand, more people would be able to contribute if we chose languages like JavaScript or PHP.
+
+## Backend Web Server
 
 * [Elixir](http://elixir-lang.org), [Phoenix](https://phoenixframework.org/)
 * [Clojure](https://clojure.org/), [Luminus](http://www.luminusweb.net/)
 * [Go](https://golang.org/), [Revel](https://revel.github.io/)
 * [Ruby](https://www.ruby-lang.org/en/), [Rails](https://rubyonrails.org/)
 
+## Backend Computations / Background Jobs
+
+* [Rust](https://www.rust-lang.org/)
+* [Go](https://golang.org/), [Revel](https://revel.github.io/)
+* [Elixir](http://elixir-lang.org), [Phoenix](https://phoenixframework.org/)
+* [Clojure](https://clojure.org/), [Luminus](http://www.luminusweb.net/)
+
 ## Frontend
 
 * [Reason](https://reasonml.github.io/)
 * [ClojureScript](https://clojurescript.org/)
-* TypeScript, ES6
-* React, Redux
+* [TypeScript](https://www.typescriptlang.org/), ES6
+* [React](https://reactjs.org/), [Redux](https://redux.js.org/)
 
 ## Databases
 
