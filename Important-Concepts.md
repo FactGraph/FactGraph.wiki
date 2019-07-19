@@ -1,0 +1,7 @@
+* [Ontology](https://en.wikipedia.org/wiki/Ontology_(information_science))
+* [Bayesian probability](https://en.wikipedia.org/wiki/Bayesian_probability)
+  * [Bayesian Priors](https://en.wikipedia.org/wiki/Prior_probability)
+* [Bertrand paradox](https://en.wikipedia.org/wiki/Bertrand_paradox_(probability))
+* [Argument Maps](https://en.wikipedia.org/wiki/Argument_map)
+* [Graph Database](https://en.wikipedia.org/wiki/Graph_database)
+* [Knowledge Base](https://en.wikipedia.org/wiki/Knowledge_base)
