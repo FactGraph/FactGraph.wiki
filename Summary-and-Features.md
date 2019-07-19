@@ -4,6 +4,12 @@ FactGraph will be a public graph database of facts (nodes), and the relationship
 
 Core graph contributions should generally come from qualified and verified experts (with a Masters or PhD.) 
 
-There could also be a secondary "social" layer above the core graph, to encourage debate and conversation (this functionality will be similar to [Kialo](https://www.kialo.com/)). People should be able to sign up for an account, and keep track of their personal beliefs (or even start their own graph from a clean slate.) The software will be able to detect "cognitive dissonance" in their own worldview. the software should also show belief statistics across different regions, etc. People from different religions could maintain their own subset of the graph, or a separate graph that has some links to the core graph. E.g. A graph that demonstrates a Christian worldview, and includes all the teachings from the Bible. (And where the software could eventually calculate a complete list of all inconsistencies in religious texts.)
+There should be a secondary "social" layer on top of the core graph. This will be very similar to [Kialo](https://www.kialo.com/)), and will encourage debate and conversation.
+
+People should be able to sign up for a personal account, and keep track of their personal beliefs (or even start their own graph from a clean slate.) After filling in a questionnaire, the software should be able to detect any "cognitive dissonance" in their worldview. It should also show them new evidence that they should consider, and tell them if some of their beliefs are indefensible.
+
+The software could show statistics across different regions, etc. People from different religious groups could maintain their own subset of the graph, or a separate graph that has some links to the core graph. E.g. A graph that demonstrates a Christian worldview, and includes all the teachings from the Bible. (Perhaps the software could eventually calculate a list of inconsistencies in religious texts. In the meantime, I'm sure people would like to add these manually.)
 
 It's important that we don't alienate people with different beliefs, and we don't try to impose our own worldview on others. The truth should arise naturally, and it should not be forced. The software must allow for some level of conflict and cognitive dissonance.
+
+This means that we should allow Scientologists to enumerate their core beliefs and contribute to the graph.
