@@ -33,7 +33,7 @@
   * [Mercury.co](https://mercury.co) is modern banking software [written in Haskell](https://www.reddit.com/r/haskell/comments/8g9jj8/mercury_is_hiring_an_engineer/).
 * [Reason](https://reasonml.github.io/), [Opium](https://github.com/rgrinberg/opium) (or Node.js)
   * [Reddit: Reason web servers/framework and ORM suggestions?](https://www.reddit.com/r/reasonml/comments/7t6j6p/reason_web_serversframework_and_orm_suggestions/)
-  * [ReasonML Forums: What’s your actual backend language and why?)[https://reasonml.chat/t/whats-your-actual-backend-language-and-why/292/6]
+  * [ReasonML Forums: What’s your actual backend language and why?](https://reasonml.chat/t/whats-your-actual-backend-language-and-why/292/6)
     * => Mostly JS / Node.js
 
 ## Backend Computations / Background Jobs
