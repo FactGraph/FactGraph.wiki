@@ -1,6 +1,5 @@
 * [Kialo](https://www.kialo.com/)
   * Questions, arguments, and ratings are based on public opinion.
-
 * [Arguman](https://en.arguman.org/)
 * [Argunet](http://www.argunet.org)
 * [Argdown](https://argdown.org)
