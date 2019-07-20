@@ -54,6 +54,16 @@
 
 # Logo
 
-![An idea for a FactGraph logo](https://github.com/FactGraph/FactGraph-Assets/raw/master/Logo/factgraph-logo.png)
+### Regular 
 
-[Sketch file](https://github.com/FactGraph/FactGraph-Assets/blob/master/Logo/factgraph-logo.sketch)
+<a href="https://github.com/FactGraph/FactGraph-Assets/raw/master/Logo/factgraph-logo.png">
+<img src="https://github.com/FactGraph/FactGraph-Assets/raw/master/Logo/factgraph-logo.png" width="200" height="200" />
+</a>
+
+### Inverted
+
+<a href="https://github.com/FactGraph/FactGraph-Assets/raw/master/Logo/factgraph-logo-inverse.png">
+<img src="https://github.com/FactGraph/FactGraph-Assets/raw/master/Logo/factgraph-logo-inverse.png" width="200" height="200" />
+</a>
+
+### [Sketch file](https://github.com/FactGraph/FactGraph-Assets/blob/master/Logo/factgraph-logo-v2.sketch)
