@@ -10,7 +10,7 @@
 
 # Options
 
-> Likely choices are in **bold**.
+> Most likely choices are in **bold**.
 
 
 --------------------
