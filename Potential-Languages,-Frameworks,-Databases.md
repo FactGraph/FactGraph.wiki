@@ -23,7 +23,7 @@
 ## Backend (maybe just an API)
 
 * **[Elixir](http://elixir-lang.org)**, [Phoenix](https://phoenixframework.org/)
-  * **[Elchemy](https://github.com/wende/elchemy)**: "Write Elixir code using statically-typed Elm-like syntax."
+  * [Elchemy](https://github.com/wende/elchemy): "Write Elixir code using statically-typed Elm-like syntax."
 * [Go](https://golang.org/), [Revel](https://revel.github.io/)
 * [Ruby](https://www.ruby-lang.org/en/), [Rails](https://rubyonrails.org/)
 * [TypeScript](https://www.typescriptlang.org/), [Node.js](https://nodejs.org/en/)
@@ -34,6 +34,7 @@
 * [Clojure](https://clojure.org/), [Luminus](http://www.luminusweb.net/)
   * [Companies using Clojure](https://leonid.shevtsov.me/post/companies-that-are-using-clojure/)
 * [Haskell](https://www.haskell.org/), [Yesod/Persistent](https://www.yesodweb.com/book/persistent)
+  * [An opinionated guide to Haskell in 2018](https://lexi-lambda.github.io/blog/2018/02/10/an-opinionated-guide-to-haskell-in-2018/)
   * [Mercury.co](https://mercury.co) is modern banking software [written in Haskell](https://www.reddit.com/r/haskell/comments/8g9jj8/mercury_is_hiring_an_engineer/).
 * [Reason](https://reasonml.github.io/), [Opium](https://github.com/rgrinberg/opium) (or Node.js)
   * [Reddit: Reason web servers/framework and ORM suggestions?](https://www.reddit.com/r/reasonml/comments/7t6j6p/reason_web_serversframework_and_orm_suggestions/)
