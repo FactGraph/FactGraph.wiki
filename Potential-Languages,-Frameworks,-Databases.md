@@ -24,6 +24,7 @@
 
 * **[Elixir](http://elixir-lang.org)**, [Phoenix](https://phoenixframework.org/)
   * [Elchemy](https://github.com/wende/elchemy): "Write Elixir code using statically-typed Elm-like syntax."
+* [Crystal](https://crystal-lang.org/)
 * [Go](https://golang.org/), [Revel](https://revel.github.io/)
 * [Ruby](https://www.ruby-lang.org/en/), [Rails](https://rubyonrails.org/)
 * [TypeScript](https://www.typescriptlang.org/), [Node.js](https://nodejs.org/en/)
