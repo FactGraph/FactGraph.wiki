@@ -37,6 +37,8 @@
 * [Haskell](https://www.haskell.org/), [Yesod/Persistent](https://www.yesodweb.com/book/persistent)
   * [An opinionated guide to Haskell in 2018](https://lexi-lambda.github.io/blog/2018/02/10/an-opinionated-guide-to-haskell-in-2018/)
   * [Mercury.co](https://mercury.co) is modern banking software [written in Haskell](https://www.reddit.com/r/haskell/comments/8g9jj8/mercury_is_hiring_an_engineer/).
+* [Idris](https://www.idris-lang.org/)
+  * [joaomilho/awesome-idris](https://github.com/joaomilho/awesome-idris)
 * [Reason](https://reasonml.github.io/), [Opium](https://github.com/rgrinberg/opium) (or Node.js)
   * [Reddit: Reason web servers/framework and ORM suggestions?](https://www.reddit.com/r/reasonml/comments/7t6j6p/reason_web_serversframework_and_orm_suggestions/)
   * [ReasonML Forums: What’s your actual backend language and why?](https://reasonml.chat/t/whats-your-actual-backend-language-and-why/292/6)
@@ -48,6 +50,7 @@
 
 * **[Rust](https://www.rust-lang.org/)**
 * **[Elixir](http://elixir-lang.org) / [Elchemy](https://github.com/wende/elchemy)**
+* [Idris](https://www.idris-lang.org/)
 * [Go](https://golang.org/)
 * [Clojure](https://clojure.org/)
 * [OCaml](https://ocaml.org/)
