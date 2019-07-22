@@ -61,6 +61,7 @@
 * [Elm](https://elm-lang.org/)
   * [YouTube: "Make the Back-End Team Jealous: Elm in Production" by Richard Feldman](https://www.youtube.com/watch?v=FV0DXNB94NE&feature=youtu.be)
 * [ClojureScript](https://clojurescript.org/)
+  * [re-frame](https://github.com/Day8/re-frame)
 * [Cycle.js](https://cycle.js.org/)
 * [Svelte](https://svelte.technology/)
   * [No TypeScript yet](https://github.com/sveltejs/svelte/issues/1639)
