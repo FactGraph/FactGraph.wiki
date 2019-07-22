@@ -71,7 +71,9 @@
 
 ## Databases
 
-* **[Neo4J](https://neo4j.com/)**
+* **[Datatomic](https://www.datomic.com/)**
+  * [Using Datomic as a Graph Database](https://hashrocket.com/blog/posts/using-datomic-as-a-graph-database)
+* [Neo4J](https://neo4j.com/)
 * **[Postgres](https://www.postgresql.org/)**
 * **[Redis](https://redis.io/)**
 
