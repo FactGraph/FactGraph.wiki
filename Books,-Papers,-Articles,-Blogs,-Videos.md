@@ -1,6 +1,13 @@
 # Books
 
-* [Debate Dynamics: How Controversy Improves Our Beliefs, by Gregor Betz](https://dl.acm.org/citation.cfm?id=2380965)
+* [Gregor Betz: Debate Dynamics: How Controversy Improves Our Beliefs, by ](https://dl.acm.org/citation.cfm?id=2380965)
+* [[Argunet] Six critical thinking textbooks reviewed](http://www.argunet.org/2013/05/07/six-critical-thinking-textbooks-reviewed-textbook-reviews-series-1/)
+  * [Tracy Bowell and Gary Kemp: Critical Thinking: A Concise Guide](https://www.amazon.com/Critical-Thinking-Concise-Tracy-Bowell/dp/0415471834)
+  * [John Butterworth and Geoff Thwaites](https://www.amazon.com/Thinking-Skills-Cambridge-International-Examinations/dp/1107606306)
+  * [Alec Fisher: Critical Thinking: An Introduction](https://www.amazon.com/Critical-Thinking-Introduction-International-Examinations/dp/1107401984)
+  * [Alec Fisher: The Logic of Real Arguments](https://www.amazon.com/Logic-Real-Arguments-Alec-Fisher/dp/0521654815)
+  * [Joe Y. F. Lau: An Introduction to Critical Thinking and Creativity: Think More, Think Better](https://www.amazon.com/Introduction-Critical-Thinking-Creativity-Better/dp/0470195096)
+  * [Anne Thomson: Critical Reasoning: A Practical Introduction](https://www.amazon.com/Critical-Reasoning-Introduction-Anne-Thomson/dp/0415445876)
 
 # Papers
 
