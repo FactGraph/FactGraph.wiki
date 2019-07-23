@@ -9,6 +9,7 @@
   * [Search API](https://developers.google.com/knowledge-graph/)
 * [Groupidea](https://groupidea.com/)
 * [OpMAP](https://opmap.github.io)
+* [Roam](http://roamresearch.com/)
 * [TopicQuests](http://www.topicquests.org)
 * [Woost](https://woost.space)
 
