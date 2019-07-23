@@ -1,6 +1,6 @@
 # Books
 
-* [Gregor Betz - Debate Dynamics: How Controversy Improves Our Beliefs](https://dl.acm.org/citation.cfm?id=2380965)
+* [Debate Dynamics: How Controversy Improves Our Beliefs, by Gregor Betz](https://dl.acm.org/citation.cfm?id=2380965)
 
 # Papers
 
