@@ -1,12 +1,16 @@
-* [Kialo](https://www.kialo.com/)
-  * Questions, arguments, and ratings are based on public opinion.
-* [TopicQuests](http://www.topicquests.org)
+* [Argdown](https://argdown.org)
 * [Arguman](https://en.arguman.org/)
 * [Argunet](http://www.argunet.org)
-* [Argdown](https://argdown.org)
+* [Debatelab](http://debatelab.philosophie.kit.edu)
+* [Kialo](https://www.kialo.com/)
+  * Questions, arguments, and ratings are based on public opinion.
 * [Google Knowledge Graph](https://en.wikipedia.org/wiki/Knowledge_Graph)
   * [YouTube: Introducing the Knowledge Graph](https://www.youtube.com/watch?v=mmQl6VGvX-c) 
   * [Search API](https://developers.google.com/knowledge-graph/)
-* [Debatelab](http://debatelab.philosophie.kit.edu)
-* [OpMAP](https://opmap.github.io)
 * [Groupidea](https://groupidea.com/)
+* [OpMAP](https://opmap.github.io)
+* [TopicQuests](http://www.topicquests.org)
+* [Woost](https://woost.space)
+
+
+
