@@ -27,5 +27,6 @@ These are some example questions that might be answered by the database (or we m
   * Does bear bile break down gallstones?
 * Is the placebo effect real?
 * Does water have a “memory"?
+* [Should Dihydrogen monoxide be banned?](https://web.archive.org/web/19961031232918/http://media.circus.com/~no_dhmo/?utm_source=share&utm_medium=ios_app)
 
 > (Visit [/r/insanepeoplefacebook](https://www.reddit.com/r/insanepeoplefacebook) for inspiration.)
