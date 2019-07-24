@@ -11,7 +11,7 @@
 * [Hyperknowledge](https://gitlab.com/hyperknowledge/hyperknowledge)
 * [OpMAP](https://opmap.github.io)
 * [Roam](http://roamresearch.com/)
-* [Semantic Web (Wikipedia)](https://en.m.wikipedia.org/wiki/Semantic_Web)
+* [Semantic Web](https://en.m.wikipedia.org/wiki/Semantic_Web)
 * [TopicQuests](http://www.topicquests.org)
 * [Woost](https://woost.space)
 
