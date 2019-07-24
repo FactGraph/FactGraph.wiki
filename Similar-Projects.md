@@ -8,10 +8,10 @@
   * [YouTube: Introducing the Knowledge Graph](https://www.youtube.com/watch?v=mmQl6VGvX-c) 
   * [Search API](https://developers.google.com/knowledge-graph/)
 * [Groupidea](https://groupidea.com/)
+* [Hyperknowledge](https://gitlab.com/hyperknowledge/hyperknowledge)
 * [OpMAP](https://opmap.github.io)
 * [Roam](http://roamresearch.com/)
 * [TopicQuests](http://www.topicquests.org)
 * [Woost](https://woost.space)
-
 
 
