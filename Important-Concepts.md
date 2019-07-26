@@ -1,4 +1,5 @@
 * [Issue-based information system (IBIS)](https://en.wikipedia.org/wiki/Issue-based_information_system)
+* [Wicked problem](https://en.wikipedia.org/wiki/Wicked_problem)
 * [Semantics of logic](https://en.wikipedia.org/wiki/Semantics_of_logic)
 * [Entailments / Logical Consequences](https://en.wikipedia.org/wiki/Logical_consequence)
 * [Non-monotonic logic](https://en.wikipedia.org/wiki/Non-monotonic_logic)
