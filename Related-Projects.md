@@ -2,6 +2,7 @@
 * [Arguman](https://en.arguman.org/)
 * [Argunet](http://www.argunet.org)
 * [Debatelab](http://debatelab.philosophie.kit.edu)
+* [IdeaLoom](https://idealoom.org/)
 * [Kialo](https://www.kialo.com/)
   * Questions, arguments, and ratings are based on public opinion.
 * [Google Knowledge Graph](https://en.wikipedia.org/wiki/Knowledge_Graph)
