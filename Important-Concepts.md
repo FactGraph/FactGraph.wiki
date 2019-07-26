@@ -1,4 +1,5 @@
 * [Ontology](https://en.wikipedia.org/wiki/Ontology_(information_science))
+* [Non-monotonic logic](https://en.wikipedia.org/wiki/Non-monotonic_logic)
 * [Bayesian probability](https://en.wikipedia.org/wiki/Bayesian_probability)
   * [Bayesian Priors](https://en.wikipedia.org/wiki/Prior_probability)
 * [Bertrand paradox](https://en.wikipedia.org/wiki/Bertrand_paradox_(probability))
