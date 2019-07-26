@@ -2,6 +2,7 @@
 * [Arguman](https://en.arguman.org/)
 * [Argunet](http://www.argunet.org)
 * [Compendium](http://compendium.open.ac.uk/)
+* [Cyc](https://en.wikipedia.org/wiki/Cyc)
 * [Debategraph](https://debategraph.org)
 * [Debatelab](http://debatelab.philosophie.kit.edu)
 * [IdeaLoom](https://idealoom.org/)
@@ -21,3 +22,6 @@
 * [Wikidata](https://www.wikidata.org/wiki/Wikidata)
 * [Woost](https://woost.space)
 
+Semi-related Projects:
+
+* [BabelNet](https://en.wikipedia.org/wiki/BabelNet)
