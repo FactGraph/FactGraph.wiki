@@ -31,3 +31,5 @@ These are some example questions that might be answered by the database (or we m
 * Should Arabic numerals be banned from US schools?
 
 > (Visit [/r/insanepeoplefacebook](https://www.reddit.com/r/insanepeoplefacebook) for inspiration.)
+
+Maybe also include some obvious/absurd/undecidable questions/statements as test cases (to make sure the software is functioning properly, even for the live graph).
