@@ -1,4 +1,4 @@
-# Books
+## Books
 
 * [Gregor Betz: Debate Dynamics: How Controversy Improves Our Beliefs](https://dl.acm.org/citation.cfm?id=2380965)
 * [[Argunet] Six critical thinking textbooks reviewed](http://www.argunet.org/2013/05/07/six-critical-thinking-textbooks-reviewed-textbook-reviews-series-1/):
@@ -9,24 +9,24 @@
   * **[Joe Y. F. Lau: An Introduction to Critical Thinking and Creativity: Think More, Think Better](https://www.amazon.com/Introduction-Critical-Thinking-Creativity-Better/dp/0470195096)**
   * [Anne Thomson: Critical Reasoning: A Practical Introduction](https://www.amazon.com/Critical-Reasoning-Introduction-Anne-Thomson/dp/0415445876)
 
-# Papers
+## Papers
 
 * [Dr. Douglas C. Engelbart - Boosting our Collective IQ](https://www.dougengelbart.org/pubs/books/augment-133150.pdf)
 
-# Articles
+## Articles
 
 * [Why Do Many Reasonable People Doubt Science?](https://www.nationalgeographic.com/magazine/2015/03/science-doubters-climate-change-vaccinations-gmos/)
 
-# Blogs
+## Blogs
 
 * [TopicQuests.org Blog](http://www.topicquests.org/blog/)
 
-# Videos
+## Videos
 
 * [Youtube: Gregor Betz - Simulating Debate Dynamics](https://www.youtube.com/watch?v=aIFq8McAoZY&feature=youtu.be)
 
 
-# Tangential Resources
+# Semi-related / Interesting
 
 * [WTF is a knowledge graph? (Introductory)](https://hackernoon.com/wtf-is-a-knowledge-graph-a16603a1a25f)
 * [One Genius' Lonely Crusade to Teach a Computer Common Sense](https://www.wired.com/2016/03/doug-lenat-artificial-intelligence-common-sense-engine/?mbid=social_twitter)
