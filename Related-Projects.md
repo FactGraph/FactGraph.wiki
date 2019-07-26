@@ -17,6 +17,7 @@
   * [GitLab: HyperKnowledge README](https://gitlab.com/hyperknowledge/hyperknowledge)
 * [OpMAP](https://opmap.github.io)
 * [Roam](http://roamresearch.com/)
+* [Schema.org](https://schema.org/)
 * [Semantic Web](https://en.m.wikipedia.org/wiki/Semantic_Web)
 * [TopicQuests](http://www.topicquests.org)
 * [Wikidata](https://www.wikidata.org/wiki/Wikidata)
