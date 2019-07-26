@@ -17,5 +17,6 @@
 * [Roam](http://roamresearch.com/)
 * [Semantic Web](https://en.m.wikipedia.org/wiki/Semantic_Web)
 * [TopicQuests](http://www.topicquests.org)
+* [Wikidata](https://www.wikidata.org/wiki/Wikidata)
 * [Woost](https://woost.space)
 
