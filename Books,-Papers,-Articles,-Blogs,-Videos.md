@@ -24,3 +24,9 @@
 # Videos
 
 * [Youtube: Gregor Betz - Simulating Debate Dynamics](https://www.youtube.com/watch?v=aIFq8McAoZY&feature=youtu.be)
+
+
+# Tangential Resources
+
+* [WTF is a knowledge graph? (Introductory)](https://hackernoon.com/wtf-is-a-knowledge-graph-a16603a1a25f)
+* [One Genius' Lonely Crusade to Teach a Computer Common Sense](https://www.wired.com/2016/03/doug-lenat-artificial-intelligence-common-sense-engine/?mbid=social_twitter)
