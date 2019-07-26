@@ -1,6 +1,7 @@
 * [Argdown](https://argdown.org)
 * [Arguman](https://en.arguman.org/)
 * [Argunet](http://www.argunet.org)
+* [Debategraph](https://debategraph.org)
 * [Debatelab](http://debatelab.philosophie.kit.edu)
 * [IdeaLoom](https://idealoom.org/)
 * [Kialo](https://www.kialo.com/)
