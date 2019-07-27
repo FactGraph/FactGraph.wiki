@@ -23,6 +23,7 @@
 * [TopicQuests](http://www.topicquests.org)
 * [Wikidata](https://www.wikidata.org/wiki/Wikidata)
 * [Woost](https://woost.space)
+* [YAGO (Yet Another Great Ontology)](https://en.wikipedia.org/wiki/YAGO_(database))
 
 Semi-related Projects:
 
