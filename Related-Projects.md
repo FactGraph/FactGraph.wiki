@@ -20,6 +20,7 @@
 * [Roam](http://roamresearch.com/)
 * [Schema.org](https://schema.org/)
 * [Semantic Web](https://en.m.wikipedia.org/wiki/Semantic_Web)
+* [SUMO (ontology)](http://www.adampease.org/OP/)
 * [TopicQuests](http://www.topicquests.org)
 * [Wikidata](https://www.wikidata.org/wiki/Wikidata)
 * [Woost](https://woost.space)
