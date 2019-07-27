@@ -3,6 +3,7 @@
 * [Argunet](http://www.argunet.org)
 * [Compendium](http://compendium.open.ac.uk/)
 * [Cyc](https://en.wikipedia.org/wiki/Cyc)
+* [DBPedia](http://dbpedia.org)
 * [Debategraph](https://debategraph.org)
 * [Debatelab](http://debatelab.philosophie.kit.edu)
 * [IdeaLoom](https://idealoom.org/)
