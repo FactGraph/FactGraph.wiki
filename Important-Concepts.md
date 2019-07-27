@@ -10,3 +10,4 @@
 * [Argument Maps](https://en.wikipedia.org/wiki/Argument_map)
 * [Graph Database](https://en.wikipedia.org/wiki/Graph_database)
 * [Knowledge Base](https://en.wikipedia.org/wiki/Knowledge_base)
+* [OWL - Web Ontology Language](https://www.cambridgesemantics.com/blog/semantic-university/learn-owl-rdfs/owl-101/)
