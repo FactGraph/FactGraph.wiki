@@ -11,3 +11,5 @@
 * [Graph Database](https://en.wikipedia.org/wiki/Graph_database)
 * [Knowledge Base](https://en.wikipedia.org/wiki/Knowledge_base)
 * [OWL - Web Ontology Language](https://www.cambridgesemantics.com/blog/semantic-university/learn-owl-rdfs/owl-101/)
+* [RDF - Resource Description Framework](https://en.wikipedia.org/wiki/Resource_Description_Framework)
+* [SPARQL](https://en.wikipedia.org/wiki/SPARQL)
