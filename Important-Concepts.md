@@ -12,4 +12,5 @@
 * [Knowledge Base](https://en.wikipedia.org/wiki/Knowledge_base)
 * [OWL - Web Ontology Language](https://www.cambridgesemantics.com/blog/semantic-university/learn-owl-rdfs/owl-101/)
 * [RDF - Resource Description Framework](https://en.wikipedia.org/wiki/Resource_Description_Framework)
+  * [RDF Applications](https://en.wikipedia.org/wiki/Resource_Description_Framework#Applications)
 * [SPARQL](https://en.wikipedia.org/wiki/SPARQL)
