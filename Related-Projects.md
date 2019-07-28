@@ -10,6 +10,7 @@
 * [KBPedia](http://kbpedia.org/)
 * [Kialo](https://www.kialo.com/)
   * Questions, arguments, and ratings are based on public opinion.
+* [LarKC: The Large Knowledge Collider](http://larkc.org/)
 * [GlobalSensemaking](http://globalsensemaking.net/) (Community)
 * [Google Knowledge Graph](https://en.wikipedia.org/wiki/Knowledge_Graph)
   * [YouTube: Introducing the Knowledge Graph](https://www.youtube.com/watch?v=mmQl6VGvX-c) 
