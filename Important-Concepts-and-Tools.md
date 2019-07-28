@@ -15,6 +15,7 @@
   * [Modus tollens](https://en.wikipedia.org/wiki/Modus_tollens)
   * [Universal Quantification](https://en.wikipedia.org/wiki/Universal_quantification)
   * [Existential Quantification](https://en.wikipedia.org/wiki/Existential_quantification)
+* [https://en.wikipedia.org/wiki/Gödel%27s_incompleteness_theorems](Gödel's incompleteness theorems)
 * [Bertrand paradox](https://en.wikipedia.org/wiki/Bertrand_paradox_(probability))
 * [Argument Maps](https://en.wikipedia.org/wiki/Argument_map)
 * [Graph Database](https://en.wikipedia.org/wiki/Graph_database)
