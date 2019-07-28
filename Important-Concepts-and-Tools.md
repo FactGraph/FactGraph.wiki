@@ -17,6 +17,7 @@
 * [Argument Maps](https://en.wikipedia.org/wiki/Argument_map)
 * [Graph Database](https://en.wikipedia.org/wiki/Graph_database)
 * [Knowledge Base](https://en.wikipedia.org/wiki/Knowledge_base)
+* [Symbolic AI, aka GOFAI (Good Old-Fashioned Artificial Intelligence)](https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence)
 
 # Tools / Specifications
 
