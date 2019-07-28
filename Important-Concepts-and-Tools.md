@@ -25,3 +25,4 @@
   * [RDF Applications](https://en.wikipedia.org/wiki/Resource_Description_Framework#Applications)
 * [SPARQL](https://en.wikipedia.org/wiki/SPARQL)
 * [TPTP (Thousands of Problems for Theorem Provers) - Problem Library](http://www.tptp.org/)
+  * [Cyc TPTP Challenge Set](https://www.cyc.com/exported-cyc-content/tptp-challenge-set/)
