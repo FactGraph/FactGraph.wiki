@@ -1,3 +1,4 @@
+* [Ontological argument](https://en.wikipedia.org/wiki/Ontological_argument)
 * [Gödel's ontological proof](https://en.wikipedia.org/wiki/G%C3%B6del%27s_ontological_proof)
   * [Formal Proof in TPTP](http://www.tptp.org/cgi-bin/SeeTPTP?Category=Problems&Domain=PHI&File=PHI003^1.p)
     * [Axioms for Quantified Modal Logic](http://www.tptp.org/cgi-bin/SeeTPTP?Category=Axioms&File=LCL016^0.ax)
