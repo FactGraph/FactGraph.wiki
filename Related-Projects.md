@@ -23,6 +23,7 @@
 * [Semantic Web](https://en.m.wikipedia.org/wiki/Semantic_Web)
 * [SUMO (ontology)](http://www.adampease.org/OP/)
 * [TopicQuests](http://www.topicquests.org)
+* [UMBEL](https://en.wikipedia.org/wiki/UMBEL)
 * [Wikidata](https://www.wikidata.org/wiki/Wikidata)
 * [Woost](https://woost.space)
 * [YAGO (Yet Another Great Ontology)](https://en.wikipedia.org/wiki/YAGO_(database))
