@@ -1,6 +1,7 @@
 ## Books
 
 * [Gregor Betz: Debate Dynamics: How Controversy Improves Our Beliefs](https://dl.acm.org/citation.cfm?id=2380965)
+* [M. Fitting: Types, Tableaus, and Gödel’s God](https://www.amazon.com/Types-Tableaus-G%C3%B6dels-Trends-Logic/dp/9401039127)
 * [[Argunet] Six critical thinking textbooks reviewed](http://www.argunet.org/2013/05/07/six-critical-thinking-textbooks-reviewed-textbook-reviews-series-1/):
   * **[Tracy Bowell and Gary Kemp: Critical Thinking: A Concise Guide](https://www.amazon.com/Critical-Thinking-Concise-Tracy-Bowell/dp/0415471834)**
   * [John Butterworth and Geoff Thwaites](https://www.amazon.com/Thinking-Skills-Cambridge-International-Examinations/dp/1107606306)
