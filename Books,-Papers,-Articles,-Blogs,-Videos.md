@@ -29,5 +29,8 @@
 # Semi-related / Interesting
 
 * [WTF is a knowledge graph? (Introductory)](https://hackernoon.com/wtf-is-a-knowledge-graph-a16603a1a25f)
-* [One Genius' Lonely Crusade to Teach a Computer Common Sense](https://www.wired.com/2016/03/doug-lenat-artificial-intelligence-common-sense-engine/?mbid=social_twitter)
-* [Cycorp: The Cost of Common Sense](https://www.technologyreview.com/s/403803/cycorp-the-cost-of-common-sense/)
+* **Cyc**
+  * [The Most Ambitious Artificial Intelligence Project In The World Has Been Operating In Near Secrecy For 30 Years](https://www.businessinsider.com/cycorp-ai-2014-7)
+  * [One Genius' Lonely Crusade to Teach a Computer Common Sense](https://www.wired.com/2016/03/doug-lenat-artificial-intelligence-common-sense-engine/?mbid=social_twitter)
+  * [Cycorp: The Cost of Common Sense](https://www.technologyreview.com/s/403803/cycorp-the-cost-of-common-sense/)
+  * [Fare Thee Well, OpenCyc](http://www.mkbergman.com/2034/fare-thee-well-opencyc/)
