@@ -2,6 +2,7 @@
 * [Arguman](https://en.arguman.org/)
 * [Argunet](http://www.argunet.org)
 * [Compendium](http://compendium.open.ac.uk/)
+* [CLIPS](http://www.clipsrules.net/)
 * [Cyc](https://en.wikipedia.org/wiki/Cyc)
 * [DBPedia](http://dbpedia.org)
 * [Debategraph](https://debategraph.org)
