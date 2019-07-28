@@ -7,6 +7,7 @@
 * [Debategraph](https://debategraph.org)
 * [Debatelab](http://debatelab.philosophie.kit.edu)
 * [IdeaLoom](https://idealoom.org/)
+* [KBPedia](http://kbpedia.org/)
 * [Kialo](https://www.kialo.com/)
   * Questions, arguments, and ratings are based on public opinion.
 * [GlobalSensemaking](http://globalsensemaking.net/) (Community)
