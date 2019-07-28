@@ -42,7 +42,8 @@ If this were a reactive model, you could tweak the value of Z to see how X, Y, A
 
 > **I think we should be doing more of this kind of modelling. Building more accurate maps of the world, and reasoning straight from them, instead of trying to build complicated webs of arguments.**
 
-* [Discussion about OpenCyc limitations, and a rebuttal](https://news.ycombinator.com/item?id=7981243)
+* [HN: Ambitious Artificial Intelligence Project Operating In Near-Secrecy For 30 Years](https://news.ycombinator.com/item?id=7980458)
+  * [Discussion about OpenCyc limitations, and a rebuttal](https://news.ycombinator.com/item?id=7981243)
 
 ## Twitter
 
