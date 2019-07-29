@@ -14,6 +14,7 @@
 
 * [Dr. Douglas C. Engelbart - Boosting our Collective IQ](https://www.dougengelbart.org/pubs/books/augment-133150.pdf)
 * [Lenat, Brown - Why AM and Eurisko Appear to Work](https://www.aaai.org/Papers/AAAI/1983/AAAI83-059.pdf)
+* [Higher-Order Modal Logics: Automation and Applications](http://page.mi.fu-berlin.de/cbenzmueller/papers/C46.pdf)
 
 ## Articles
 
