@@ -1,6 +1,7 @@
 * [Argdown](https://argdown.org)
 * [Arguman](https://en.arguman.org/)
 * [Argunet](http://www.argunet.org)
+* [Canonical Debate Lab](https://canonicaldebatelab.com)
 * [Compendium](http://compendium.open.ac.uk/)
 * [CLIPS](http://www.clipsrules.net/)
 * [Cyc](https://en.wikipedia.org/wiki/Cyc)
