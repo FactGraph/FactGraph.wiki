@@ -26,6 +26,7 @@
 * [Roam](http://roamresearch.com/)
 * [Schema.org](https://schema.org/)
 * [Semantic Web](https://en.m.wikipedia.org/wiki/Semantic_Web)
+* [Socratrees](https://socratrees.azurewebsites.net/)
 * [SUMO (ontology)](http://www.adampease.org/OP/)
 * [TopicQuests](http://www.topicquests.org)
 * [UMBEL](https://en.wikipedia.org/wiki/UMBEL)
