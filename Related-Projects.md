@@ -31,7 +31,7 @@
 * [TopicQuests](http://www.topicquests.org)
 * [UMBEL](https://en.wikipedia.org/wiki/UMBEL)
 * [Wikidata](https://www.wikidata.org/wiki/Wikidata)
-* [Woost](https://woost.space)
+* [Wust](https://github.com/woost/wust)
 * [YAGO (Yet Another Great Ontology)](https://en.wikipedia.org/wiki/YAGO_(database))
 
 Semi-related Projects:
