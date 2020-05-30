@@ -26,7 +26,7 @@
   * [GitLab: HyperKnowledge README](https://gitlab.com/hyperknowledge/hyperknowledge)
 * [OpMAP](https://opmap.github.io)
 * [Reason Score](https://reasonscore.com/)
-* [Roam](http://roamresearch.com/)
+* [Roam Research](http://roamresearch.com/)
 * [Schema.org](https://schema.org/)
 * [Semantic Web](https://en.m.wikipedia.org/wiki/Semantic_Web)
 * [Socratrees](https://socratrees.azurewebsites.net/)
