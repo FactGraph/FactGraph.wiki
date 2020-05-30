@@ -6,3 +6,9 @@ Welcome to the FactGraph wiki!
 ### Elevator Pitch
 
 A free and open source graph database of facts, evidence, hypotheses.
+
+---
+
+Build something that uses the [Cyc knowledge base and inference engine](https://en.wikipedia.org/wiki/Cyc).
+
+It would be awesome if Cycorp was bought and Cyc became an open source project.
