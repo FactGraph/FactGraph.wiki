@@ -45,12 +45,6 @@
 * AxiomGraph
 * AxioGraph
 * OpenAxiom
-* Mentat
-    * [Dune reference](https://dune.fandom.com/wiki/Mentat).
-      > A Mentat was a profession or discipline that was developed as a replacement to the computers and thinking machines following the Butlerian Jihad that banned the creation of machines in the human mind's image, just as the Spacing Guild and the Bene Gesserit took up similar functions.
-    * Doesn’t really make sense, because the whole point is that "thinking computers" were banned. And this software will be running on a computer.
-    * Maybe it could be a metaphor: We provide the data and computations, but you still need to do your own thinking.
-    * Seems like mentat.com is unused.
 
 # Logo
 
