@@ -24,6 +24,7 @@
 * [Groupidea](https://groupidea.com/)
 * [HyperKnowledge](https://hyperknowledge.org/)
   * [GitLab: HyperKnowledge README](https://gitlab.com/hyperknowledge/hyperknowledge)
+* [The Linked Open Data Cloud](https://lod-cloud.net/)
 * [OpMAP](https://opmap.github.io)
 * [Reason Score](https://reasonscore.com/)
 * [Roam Research](http://roamresearch.com/)
