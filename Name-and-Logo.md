@@ -1,4 +1,4 @@
-"FactGraph" is a working title for now. I've registered the [factgraph.org](factgraph.org) domain in case we stick to it, but no problem if not.
+"FactGraph" is a working title for now. I've registered the [factgraph.org](factgraph.org) domain in case it sticks.
 
 # Name
 
