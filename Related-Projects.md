@@ -34,6 +34,7 @@
 * [SUMO (ontology)](http://www.adampease.org/OP/)
 * [TopicQuests](http://www.topicquests.org)
 * [UMBEL](https://en.wikipedia.org/wiki/UMBEL)
+* [Underlay](https://www.underlay.org/)
 * [Wikidata](https://www.wikidata.org/wiki/Wikidata)
 * [Wust](https://github.com/woost/wust)
 * [YAGO (Yet Another Great Ontology)](https://en.wikipedia.org/wiki/YAGO_(database))
