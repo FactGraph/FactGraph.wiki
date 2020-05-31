@@ -15,6 +15,7 @@
 * [KBPedia](http://kbpedia.org/)
 * [Kialo](https://www.kialo.com/)
   * Questions, arguments, and ratings are based on public opinion.
+* [Knowledge Futures Group](https://www.knowledgefutures.org/)
 * [LarKC: The Large Knowledge Collider](http://larkc.org/)
 * [LiteMap](https://litemap.net/)
 * [GlobalSensemaking](http://globalsensemaking.net/) (Community)
