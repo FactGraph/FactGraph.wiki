@@ -1,6 +1,4 @@
-Welcome to the FactGraph wiki!
-
-> Please view the page index on the right.
+Welcome to the FactGraph wiki! Please refer to the Pages index on the right.
 
 
 ### Elevator Pitch
