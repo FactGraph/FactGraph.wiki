@@ -1,8 +1,0 @@
-* [Ontological argument](https://en.wikipedia.org/wiki/Ontological_argument)
-* [Gödel's ontological proof](https://en.wikipedia.org/wiki/G%C3%B6del%27s_ontological_proof)
-  * [Formal Proof in TPTP](http://www.tptp.org/cgi-bin/SeeTPTP?Category=Problems&Domain=PHI&File=PHI003^1.p)
-    * [Axioms for Quantified Modal Logic](http://www.tptp.org/cgi-bin/SeeTPTP?Category=Axioms&File=LCL016^0.ax)
-    * [Axioms about God](http://www.tptp.org/cgi-bin/SeeTPTP?Category=Axioms&File=PHI001^0.ax)
-* [GoedelGod - Formalizations of Gödel's Ontological Proof of God's Existence](https://github.com/FormalTheology/GoedelGod)
-* [Building Formal Ontologies for Theology and Systems of belief](https://projekter.aau.dk/projekter/files/281070062/Master_Thesis_of_Simon_Josias_Graf.pdf)
-* [Towards an Ontology of Religious and Spiritual Belief](http://ebooks.iospress.nl/volumearticle/50263)
